@@ -6,7 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-           Computer Engineering student experienced in building full stack web applications using React, TypeScript, AngularJS, Node.js, Express.js, and MySQL. Also experienced in testing and managing APIs using Postman API tool for verifying requests, responses, and API endpoints. Skilled in developing responsive frontends, RESTful APIs, backend logic, database management, and version control using Git and GitHub. 
+           Cloud Security Engineer experienced in Microsoft 365, Exchange Online, Azure, IT operations, and technical troubleshooting. Skilled in cloud administration, email security, Microsoft Entra ID, Intune, Purview, networking, and access management. Familiar with Python, JavaScript, TypeScript , REST APIs, and cloud infrastructure, with strong problem-solving and troubleshooting abilities. 
         </p>
       </div>
     </div>
